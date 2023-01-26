@@ -18,7 +18,7 @@
   + Users may not schedule a reservation if the time is already reserved.  
 
 ### 5.Court Details and Reviews (02/11/2023, 1 day)
-  + Allow users to view detailed information about a court, including its amenities
+  + Allow users to view detailed information about a facility, including its amenities
   + Allow users to leave reviews that persist 
   + Allow users to delete reviews
 
