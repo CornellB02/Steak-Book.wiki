@@ -2,7 +2,7 @@ Welcome to the OpenCourt wiki!
 
 [OpenCourt]()
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
