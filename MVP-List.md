@@ -8,22 +8,22 @@
   + Allow users to manage their account details
 
 ### 3. Court Search and Availability (02/05/2023, 3 days)
-  + Allow users to search for basketball courts by location and availability
-  + Allow users to view the courts on a map
-  + Users cannot reserve a time at the facility if that time is already reserved.
+  + Allow users to search for facilities by location and availability
+  + Allow users to view the courts on a live map
+  + Users can adjust the location being searched
 
 ### 4. Court Reservation/"Call next": (02/08/2023, 2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+  + Allow users to create reservations for facilities based on their scheduled time 
+  + Allow users to cancel reservations if they have them scheduled
+  + Users may not schedule a reservation if the time is already reserved.  
 
-### 5. Dashboard and Profile (04/11/20xx, 1 day)
-### 5. Dashboard and Profile (04/11, 1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5.Court Details and Reviews (04/11/2023, 1 day)
+  + Allow users to view detailed information about a court, including its amenities
+  + Allow users to leave reviews that persist 
+  + Allow users to delete reviews
 
-### 6. Search Users (04/12/20xx, 1 day)
-### 6. Search Users (04/12, 1 day)
-  + Users can search for other users through text to see that user's profile
+### 6. Messaging and Notifications (04/12/2023, 1 day)
+  + Allow users to receive notifications regarding their reservations and "call next"
+  + Allow users to communicate with the facility regarding their reservation
 
-### 7. Production README (04/13/20xx, 0.5 days)
-### 7. Production README (04/13, 0.5 days)
+### 7. Production README (04/13/2023, 0.5 days)
