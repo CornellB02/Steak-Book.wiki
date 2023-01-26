@@ -1,6 +1,6 @@
 Welcome to the OpenCourt wiki!
 
-[OpenCourt]()
+[Open Court]()
 
 + [MVP List](mvp-list)
 + [Feature List](feature-list)
