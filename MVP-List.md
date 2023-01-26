@@ -23,7 +23,7 @@
   + Allow users to delete reviews
 
 ### 6. Messaging and Notifications (04/12/2023, 1 day)
-  + Allow users to receive notifications regarding their reservations and "call next"
+  + Allow users to receive notifications regarding their reservations
   + Allow users to communicate with the facility regarding their reservation
 
 ### 7. Production README (04/13/2023, 0.5 days)
