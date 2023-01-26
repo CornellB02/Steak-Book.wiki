@@ -17,12 +17,12 @@
   + Allow users to cancel reservations if they have them scheduled
   + Users may not schedule a reservation if the time is already reserved.  
 
-### 5.Court Details and Reviews (04/11/2023, 1 day)
+### 5.Court Details and Reviews (02/11/2023, 1 day)
   + Allow users to view detailed information about a court, including its amenities
   + Allow users to leave reviews that persist 
   + Allow users to delete reviews
 
-### 6. Messaging and Notifications (04/12/2023, 1 day)
+### 6. Messaging and Notifications (02/12/2023, 1 day)
   + Allow users to receive notifications regarding their reservations
   + Allow users to communicate with the facility regarding their reservation
 
