@@ -26,4 +26,4 @@
   + Allow users to receive notifications regarding their reservations
   + Allow users to communicate with the facility regarding their reservation
 
-### 7. Production README (04/13/2023, 0.5 days)
+### 7. Production README (02/13/2023, 0.5 days)
