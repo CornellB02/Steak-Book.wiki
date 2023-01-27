@@ -46,10 +46,10 @@
 | `end_time`        | datetime  | not null,                   |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
- index on `user_id`
- index on `court_id`
-`belongs_to a user`
-`belongs_to a court`
++ index on `user_id`
++ index on `court_id`
++ `belongs_to a user`
++ `belongs_to a court`
 
 ## `Reviews`
 | column name       | data type | details                     |
@@ -61,10 +61,10 @@
 | `review_content`  | text      | not null                    |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
-index on `user_id`
-index on `court_id`
-`belongs_to a user`
-`belongs_to a court`
++ index on `user_id`
++ index on `court_id`
++ `belongs_to a user`
++ `belongs_to a court`
 
 ## `Notifications`
 | column name       | data type | details                     |
@@ -74,7 +74,7 @@ index on `court_id`
 | `reservation`     | references| not null, foreign_key: true |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
-index on `user_id`
-index on `reservation_id`
-`belongs_to a user`
-`belongs_to a reservation`
++ index on `user_id`
++ index on `reservation_id`
++ `belongs_to a user`
++ `belongs_to a reservation`
