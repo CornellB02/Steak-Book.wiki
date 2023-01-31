@@ -12,9 +12,10 @@
   + Allow users to search for facilities on a live map
   + Allow users to adjust the location and time of day being filtered 
 
-### 4. Suggestion Dashboard (02/09/2023, 2 days)
-  + Provides users suggestions of time and facilities to be reserved                           
-  + Signed in users will have the ability to reserve a court directly from the dashboard 
+### 4. Court Index (02/09/2023, 2 days)
+  + Provides a list all the available courts in the user's vicinity, with filters for 
+    location and availability.                           
+  + Highlight the most popular courts at the moment, based on bookings and positive reviews.
 
 ### 5. Court Reservation (02/11/2023, 3 days)
   + Users who have signed in will have the ability to create reservations for facilities based 
