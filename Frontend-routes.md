@@ -1,0 +1,26 @@
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/courts`
+  + `CourtIndex`
++ `CourtIndexItem`
+  + `/users/:userId`
++ `Users Profile`
+  + `ReservationIndex`
++ `ReservationIndexItem`
+  + `/reservations/new`
++ `ReservationForm`
+  + `/reservations/:reservationId`
++ `ReservationShow`
+  + `/reservations/:reservationId/edit`
++ `ReservationForm`
+  + `/reviews`
++ `ReviewIndex`
+  + `ReviewIndexItem`
++ `/reviews/new`
+  + `ReviewForm`
++ `/reviews/:reviewId/edit`
+  + `ReviewForm`
