@@ -5,6 +5,6 @@ Welcome to the Open Court wiki!
 
 + [Feature List](feature-list)
 + [Schema](schema)
-+ [Backend Routes](backend-routes)
++ [Backend Routes](Backend-routes)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
