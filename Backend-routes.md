@@ -8,8 +8,9 @@
 
 
 ### `Users`
-+ `GET - /api/users/:id` - Returns a single user with the specified id
 + `POST - /api/users - Creates a new user`
++ `GET - /api/users/:id` - Returns a single user
++ `PATCH - /api/users/:id` - Users to update their information
 
 ### `Session`
 + `GET - /api/session` - Restore session
