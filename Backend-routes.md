@@ -22,8 +22,6 @@
 
 
 ### `Reservations`
-+ `GET - /api/reservations` - Retrieve a list of all reservations.
-+ `GET - /api/reservations/:id` - Retrieve a single reservation with the specified id.
 + `POST - /api/reservations` - Create a new reservation.
 + `PUT - /api/reservations/:id` - Update an existing reservation with the specified id.
 + `DELETE - /api/reservations/:id` - Delete an existing reservation with the specified id.
