@@ -1,4 +1,4 @@
-  Open Court is a website  that provides a smooth and convenient experience for basketball enthusiasts to plan their games and play at their preferred courts. This is a platform that allows users to reserve and manage their basketball court reservations.
+  SteakBook is a reservation platform specifically catering to steakhouse enthusiasts. With an extensive list of top-rated steakhouses, you can easily find the perfect dining experience for any occasion. From quick bites to special celebrations, SteakBook offers seamless online booking, customizable options, and much more
 
 ### 1. Hosting On Render (02/03/2023, 0.5 days)
 
@@ -8,23 +8,23 @@
   + Provide guest/demo login for users to test the website before creating an account
   + Errors will be rendered upon unsuccessful log in or sign up
 
-### 3. Court Search (02/06/2023, 3 days)
-  + Allow users to search for facilities on a live map
+### 3. Restaurant Search (02/06/2023, 3 days)
+  + Allow users to search for restaurants  on a live map
   + Allow users to adjust the location and time of day being filtered 
 
-### 4. Court Index (02/09/2023, 2 days)
-  + Provides a list all the available courts in the user's vicinity, with filters for 
+### 4. Restaurant Index (02/09/2023, 2 days)
+  + Provides a list all the available restaurants in the user's vicinity, with filters for 
     location and availability.                           
-  + Highlight the most popular courts at the moment, based on bookings and positive reviews.
+  + Highlight the most popular restaurants at the moment, based on bookings and positive reviews.
 
-### 5. Court Reservation (02/11/2023, 3 days)
+### 5. Restaurants Reservation (02/11/2023, 3 days)
   + Users who have signed in will have the ability to create reservations for facilities based 
     on their scheduled time 
   + Users who have signed in will have the ability to cancel reservations if they have them 
     scheduled
   + Users may not schedule a reservation if the time is already reserved  
 
-### 6.Court Ratings and Reviews (02/14/2023, 3 day)
+### 6.Restaurants Ratings and Reviews (02/14/2023, 3 day)
   + Logged out users will have the ability to view ratings and reviews left by other users 
   + Logged out users will have the ability to view detailed information about a facility, 
      including its amenities
