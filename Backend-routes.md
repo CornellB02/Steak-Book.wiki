@@ -17,9 +17,9 @@
 + `POST - /api/session` - Log in
 + `DELETE - /api/session` - Log out
 
-### `Courts`
-+ `GET - /api/courts` - Retrieve a list of all courts.
-+ `GET - /api/courts/:id` - Retrieve a single court with the specified id.
+### `Restaurants `
++ `GET - /api/courts` - Retrieve a list of all restaurants.
++ `GET - /api/courts/:id` - Retrieve a single restaurant with the specified id.
 
 
 ### `Reservations`
