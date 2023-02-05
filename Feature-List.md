@@ -1,4 +1,4 @@
-  SteakBook is a reservation platform specifically catering to steakhouse enthusiasts. With an extensive list of top-rated steakhouses, you can easily find the perfect dining experience for any occasion. From quick bites to special celebrations, SteakBook offers seamless online booking, customizable options, and much more
+  Steak Book is a reservation platform specifically catering to steakhouse enthusiasts. With an extensive list of top-rated steakhouses, you can easily find the perfect dining experience for any occasion. From quick bites to special celebrations, Steak Book offers seamless online booking, customizable options, and much more
 
 ### 1. Hosting On Render (02/03/2023, 0.5 days)
 
