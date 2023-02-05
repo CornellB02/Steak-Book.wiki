@@ -1,6 +1,6 @@
-Welcome to the Open Court wiki!
+Welcome to the Steak Book wiki!
 
-[Open Court]()
+[Steak Book]()
 
 
 + [Feature List](feature-list)
