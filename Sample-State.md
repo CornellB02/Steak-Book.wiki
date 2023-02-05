@@ -1,90 +1,80 @@
 ``` JavaScript
 {
   entities: {
-    courts: {
+    steakhouses: {
       1: {
         id: 1,
-        name: "Rucker Park",
-        location: "Harlem, NY",
-        imgUrl: "https://example.com/rucker-park.jpg",
+        name: "Peter Luger Steakhouse",
+        location: "Brooklyn, NY",
+        imgUrl: "https://example.com/peter-luger.jpg",
         reviews: [1, 2]
       },
       2: {
         id: 2,
-        name: "Prospect Park",
-        location: "Brooklyn, NY",
-        imgUrl: "https://example.com/prospect-park.jpg",
+        name: "Keens Steakhouse",
+        location: "Manhattan, NY",
+        imgUrl: "https://example.com/keens.jpg",
         reviews: [3, 4]
       }
     },
     users: {
       11: {
         id: 11,
-        username: "hoop_lover",
-        imgUrl: "https://example.com/hoop_lover.jpg"
+        email: "steaklover@email.com",
+        imgUrl: "https://example.com/steaklover.jpg"
       },
       25: {
         id: 25,
-        username: "bball_fanatic",
-        imgUrl: "https://example.com/bball_fanatic.jpg"
+        email: "steakfanatic@email.com",
+        imgUrl: "https://example.com/steakfanatic.jpg"
       }
     },
     reviews: {
       1: {
         id: 1,
-        body: "Great court, good lighting!",
+        body: "Great steaks, excellent service!",
         authorId: 11,
-        courtId: 1
+        steakhouseId: 1
       },
       2: {
         id: 2,
-        body: "Not enough space for parking",
+        body: "Expensive, but worth it!",
         authorId: 25,
-        courtId: 1
+        steakhouseId: 1
       },
       3: {
         id: 3,
-        body: "Good court, but far from subway",
+        body: "Tasty steaks, but small portions",
         authorId: 11,
-        courtId: 2
+        steakhouseId: 2
       },
       4: {
         id: 4,
-        body: "Loved the scenery around the court!",
+        body: "Loved the atmosphere and the drinks!",
         authorId: 25,
-        courtId: 2
+        steakhouseId: 2
       }
     },
     reservations: {
       1: {
         id: 1,
         userId: 11,
-        courtId: 1,
+        steakhouseId: 1,
         date: "2022-02-01",
-        time: "10:00 AM"
+        time: "7:00 PM"
       },
       2: {
         id: 2,
         userId: 25,
-        courtId: 1,
+        steakhouseId: 1,
         date: "2022-02-01",
-        time: "11:00 AM"
+        time: "8:00 PM"
       }
-    },
-    availability: {
-      1: [
-        { id: 1, courtId: 1, date: "2022-02-01", time: "10:00 AM", reserved: false },
-        { id: 2, courtId: 1, date: "2022-02-01", time: "11:00 AM", reserved: true },
-        { id: 3, courtId: 1, date: "2022-02-02", time: "10:00 AM", reserved: false }
-      ],
-      2: [
-        { id: 4, courtId: 2, date: "2022-02-01", time: "10:00 AM", reserved: true },
-        { id: 5, courtId: 2, date: "2022-02-01", time: "11:00 AM", reserved: false },
-        { id: 6, courtId: 2, date: "2022-02-02", time: "10:00 AM", reserved: true }
-      ]
     }
   },
   session: {
     currentUser: 11
+  }
+}
 
 ```
