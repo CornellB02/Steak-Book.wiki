@@ -2,10 +2,14 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `F-name`          | string    | not null                  |
+| `L-name`          | string    | not null                  |
+| `phone_number`    | string    | not null,                 |
+| `address`         | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |
-| `phone_number`    | integr    | not null, unique          |
-| `address`         | string    | not null                  |         
+| `display_name`    | string    | not null, default: ""     |
+| `dietary_pref`    | string    | not null, default: ""     |
+| `special_reqs`    | string    | not null, default: ""     |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -18,7 +22,7 @@
 + `has_many reviews`
 + `has_many notifications`
 
-## `Courts`
+## `Restaurants`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
